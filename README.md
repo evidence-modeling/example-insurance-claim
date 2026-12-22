@@ -1,5 +1,15 @@
 # 保险理赔与复议
 
+在 Evidence 桌面端打开本仓库根目录。已安装 Evidence CLI 时，可以在这里运行 `evidence inspect --workspace .`。
+
+下文的 `pnpm` 命令和参考服务使用 [Evidence 主仓库](https://github.com/evidence-modeling/Evidence) 的工具链。在主仓库根目录运行以下命令，后续命令也从该目录执行。
+
+```sh
+pnpm install
+pnpm examples:fetch insurance-claim
+pnpm nx build cli
+```
+
 本案例使用只保障一次事故的财产保单：从报案到受理、核赔和打款，保险方以报案、独立定损、维修票据三份外部原件为依据。`other_evidence` 表示外部原件；API 验收走核验回执，只记录材料编号、出证方、事故编号及核定金额，不要求公开上传原件的接口。
 
 ## 看哪些规则
